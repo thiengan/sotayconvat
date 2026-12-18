@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sổ tay tập làm văn</title>
+<meta name="claude:search" content="Sổ tay giúp học sinh lớp 4 viết bài văn tả cá heo. Gồm gợi ý hình dáng, hoạt động, so sánh, từ hay, bài văn mẫu và phần luyện viết.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Bố cục: bìa ngắn, thẻ ngăn sổ, một trang giấy */
+:root{--bg:#eaf4f7;--paper:#fffdf8;--fg:#163a4d;--mute:#537080;--line:#c4dde4;--accent:#0b7794;--onaccent:#fff;--sand:#fbe9b8;
+--c0:#e3f4fb;--c1:#e6f6ee;--c2:#fff3e0;--c3:#f0edfc;--c4:#fdebee;--c5:#fbf6d9;
+--disp:'Baloo 2',system-ui,sans-serif;--body:'Nunito',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c2029;--paper:#122b36;--fg:#e4f2f5;--mute:#9dbac5;--line:#2b4b59;--accent:#5fcbe2;--onaccent:#06222b;--sand:#5c4c1c;--c0:#143746;--c1:#173a30;--c2:#3d301d;--c3:#2b2c48;--c4:#40272d;--c5:#38361c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c2029;--paper:#122b36;--fg:#e4f2f5;--mute:#9dbac5;--line:#2b4b59;--accent:#5fcbe2;--onaccent:#06222b;--sand:#5c4c1c;--c0:#143746;--c1:#173a30;--c2:#3d301d;--c3:#2b2c48;--c4:#40272d;--c5:#38361c;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--body)}
+.wrap{max-width:900px;margin:auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--disp);line-height:1.3;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,6vw,40px);color:var(--accent)} h2{font-size:26px} h3{font-size:19px} h4{margin:0;font-size:15px} p{margin:6px 0}
+header{text-align:center;margin-bottom:18px} header p{color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;position:relative;z-index:1}
+nav a{padding:8px 14px;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:var(--c0);color:var(--fg);text-decoration:none;font:600 16px var(--disp)}
+nav a[aria-current]{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+main{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:22px clamp(14px,4vw,28px)}
+.intro{border-bottom:2px dashed var(--line);padding-bottom:14px;margin-bottom:18px;color:var(--mute)}
+.box{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:18px}
+.box>h3{background:var(--c0);padding:10px 14px;font-size:17px}
+.box ul{list-style:none;margin:0;padding:0} .box li{display:flex;gap:12px;padding:10px 14px;border-top:1px solid var(--line)}
+.sw{flex:0 0 26px;height:34px;border-radius:6px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.t0{background:var(--c0)}.t1{background:var(--c1)}.t2{background:var(--c2)}.t3{background:var(--c3)}.t4{background:var(--c4)}.t5{background:var(--c5)}
+.ic{font-size:28px}
+.ss b{background:var(--sand);border-radius:20px;padding:1px 9px;font-size:13px;margin-right:4px}
+.tip{background:var(--sand);border-radius:12px;padding:10px 14px;margin-top:18px}
+.m{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)} .m span{flex:1 1 160px} .m em{min-width:7em;font-style:normal;font-weight:700}
+select,textarea{font:inherit;color:var(--fg);background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:8px 10px;max-width:100%}
+textarea{width:100%;resize:vertical;margin-bottom:14px}
+label{display:block;font-weight:700;margin-bottom:4px} label.m{display:flex;font-weight:400;margin:0}
+.sub{margin:16px 0 8px} .chips{display:flex;flex-wrap:wrap;gap:8px}
+button{font:700 15px var(--body);cursor:pointer;border:1px solid var(--line);border-radius:30px;padding:7px 14px;background:var(--c0);color:var(--fg)}
+button.go{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.part{border-radius:12px;padding:12px 16px;margin-bottom:10px} .p0{background:var(--c2)} .p1{background:var(--c0)} .p2{background:var(--c1)}
+mark{background:var(--sand);color:inherit;border-radius:4px;padding:0 3px}
+.step{margin:26px 0 10px}
+.check label{font-weight:400;display:flex;gap:10px} .check input{width:20px;height:20px;flex:0 0 20px;margin-top:4px}
+</style>
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>📒 Sổ tay tập làm văn</h1><p>Trang 1 · Tả con cá heo · Lớp 4</p></header>
+<nav aria-label="Các phần của sổ tay"><a href="#hinh-dang" data-t="hinh-dang"><span aria-hidden="true">🐬</span> Hình Dáng</a><a href="#hanh-dong" data-t="hanh-dong"><span aria-hidden="true">✨</span> Hành Động</a><a href="#so-sanh" data-t="so-sanh"><span aria-hidden="true">🌈</span> So Sánh</a><a href="#tu-hay" data-t="tu-hay"><span aria-hidden="true">📖</span> Từ Hay</a><a href="#bai-mau" data-t="bai-mau"><span aria-hidden="true">🌸</span> Bài Mẫu</a><a href="#luyen-tap" data-t="luyen-tap"><span aria-hidden="true">✍️</span> Luyện Tập</a></nav>
+<main>
+<section id="p-hinh-dang"><h2>🐬 Tả Hình Dáng</h2><p class="intro">Cá heo sống dưới biển nhưng không phải là cá. Chúng là loài thú, thở bằng phổi và nuôi con bằng sữa. Em hãy quan sát từ bao quát đến từng bộ phận nhé!</p>
+<div class="box"><h3>🎨 Màu da: tả thế nào cho hay?</h3><ul><li><i class="sw" style="background:#8d9fab"></i><div><h4>Lưng xám bạc</h4><p>Ánh lên dưới nắng. <i>So sánh: như được phủ một lớp bạc mỏng.</i></p></div></li><li><i class="sw" style="background:#4b6274"></i><div><h4>Lưng xám xanh</h4><p>Lẫn vào màu nước biển. <i>So sánh: như khoác chiếc áo màu biển cả.</i></p></div></li><li><i class="sw" style="background:#eef1f0"></i><div><h4>Bụng trắng nhạt</h4><p>Sáng hơn phần lưng. <i>So sánh: trắng như màu sữa.</i></p></div></li></ul></div>
+<div class="grid"><article class="card t0"><span class="ic" aria-hidden="true">🌊</span><h3>Thân hình</h3><p>Thân thon dài, chắc nịch, hai đầu nhỏ dần nên rẽ nước rất nhanh.</p><p class="ss"><b>so sánh</b> thon dài như một chiếc thuyền nhỏ</p></article><article class="card t1"><span class="ic" aria-hidden="true">✨</span><h3>Làn da</h3><p>Da trơn láng, không có vảy, không có lông, ướt nước thì bóng loáng.</p><p class="ss"><b>so sánh</b> bóng như được bôi một lớp dầu</p></article><article class="card t2"><span class="ic" aria-hidden="true">👁️</span><h3>Đôi mắt</h3><p>Mắt nhỏ, đen láy, nằm hai bên đầu, trông hiền và lanh lợi.</p><p class="ss"><b>so sánh</b> đen láy như hai hạt nhãn</p></article><article class="card t3"><span class="ic" aria-hidden="true">😊</span><h3>Đầu và mõm</h3><p>Trán tròn nhô cao. Mõm dài, khóe miệng cong lên như đang cười.</p><p class="ss"><b>so sánh</b> trán tròn như quả bưởi nhỏ</p></article><article class="card t4"><span class="ic" aria-hidden="true">🔺</span><h3>Các vây</h3><p>Vây lưng cong cong. Hai vây ngực giúp chú rẽ trái, rẽ phải.</p><p class="ss"><b>so sánh</b> hai vây ngực như đôi mái chèo</p></article><article class="card t5"><span class="ic" aria-hidden="true">🐬</span><h3>Cái đuôi</h3><p>Đuôi dẹt nằm ngang, đập lên đập xuống để đẩy thân đi.</p><p class="ss"><b>so sánh</b> đuôi xòe ra như một chiếc quạt</p></article></div></section>
+<section id="p-hanh-dong"><h2>✨ Tả Hành Động</h2><p class="intro">Muốn bài văn sinh động, em hãy dùng động từ mạnh và kể theo thứ tự: chú làm gì trước, làm gì sau.</p><div class="grid"><article class="card t0"><span class="ic" aria-hidden="true">💨</span><h3>Bơi</h3><p>Chú lao vun vút, lúc lặn sâu, lúc trồi lên mặt nước.</p><p class="ss"><b>so sánh</b> nhanh như một mũi tên</p></article><article class="card t1"><span class="ic" aria-hidden="true">🤸</span><h3>Nhảy</h3><p>Chú quẫy mạnh đuôi, tung mình lên cao rồi rơi xuống, nước bắn tung tóe.</p><p class="ss"><b>so sánh</b> cong mình như một chiếc cầu vồng</p></article><article class="card t2"><span class="ic" aria-hidden="true">⚽</span><h3>Diễn xiếc</h3><p>Chú khéo léo đội bóng, chui qua vòng, vẫy vây chào khán giả.</p><p class="ss"><b>so sánh</b> khéo như một diễn viên xiếc</p></article><article class="card t3"><span class="ic" aria-hidden="true">💦</span><h3>Thở</h3><p>Chú ngoi lên, thở bằng cái lỗ trên đỉnh đầu, nghe đánh “phì” một cái.</p><p class="ss"><b>so sánh</b> hơi nước phun lên như vòi phun nhỏ</p></article><article class="card t4"><span class="ic" aria-hidden="true">🎵</span><h3>Kêu</h3><p>Chú kêu lích rích, huýt gió để gọi bạn và trò chuyện với nhau.</p><p class="ss"><b>so sánh</b> ríu rít như tiếng chim hót</p></article><article class="card t5"><span class="ic" aria-hidden="true">🤝</span><h3>Sống cùng đàn</h3><p>Chú thích bơi theo đàn, quấn quýt bên nhau, rất thân thiện với người.</p><p class="ss"><b>so sánh</b> quấn quýt như một gia đình</p></article></div>
+<p class="tip"><b>Ghép câu:</b> Khi nghe tiếng còi, chú <i>quẫy đuôi</i>, <i>tung mình</i> lên cao rồi <i>lao xuống</i> làn nước xanh.</p></section>
+<section id="p-so-sanh"><h2>🌈 Hình Ảnh So Sánh</h2><p class="intro">Công thức: <b>sự vật + đặc điểm + như + hình ảnh quen thuộc</b>. Ví dụ: Làn da chú bóng loáng như được bôi dầu.</p>
+<h3>Trò chơi ghép cặp</h3><label class="m"><span>Thân cá heo như…</span><select id="m0" data-a="0"><option value="">Chọn hình ảnh</option><option value="3">một mũi tên</option><option value="0">một chiếc thuyền nhỏ</option><option value="4">tiếng chim hót</option><option value="2">đôi mái chèo</option><option value="1">hai hạt nhãn</option></select><em aria-live="polite"></em></label><label class="m"><span>Đôi mắt như…</span><select id="m1" data-a="1"><option value="">Chọn hình ảnh</option><option value="3">một mũi tên</option><option value="0">một chiếc thuyền nhỏ</option><option value="4">tiếng chim hót</option><option value="2">đôi mái chèo</option><option value="1">hai hạt nhãn</option></select><em aria-live="polite"></em></label><label class="m"><span>Hai vây ngực như…</span><select id="m2" data-a="2"><option value="">Chọn hình ảnh</option><option value="3">một mũi tên</option><option value="0">một chiếc thuyền nhỏ</option><option value="4">tiếng chim hót</option><option value="2">đôi mái chèo</option><option value="1">hai hạt nhãn</option></select><em aria-live="polite"></em></label><label class="m"><span>Cú lao mình như…</span><select id="m3" data-a="3"><option value="">Chọn hình ảnh</option><option value="3">một mũi tên</option><option value="0">một chiếc thuyền nhỏ</option><option value="4">tiếng chim hót</option><option value="2">đôi mái chèo</option><option value="1">hai hạt nhãn</option></select><em aria-live="polite"></em></label><label class="m"><span>Tiếng kêu như…</span><select id="m4" data-a="4"><option value="">Chọn hình ảnh</option><option value="3">một mũi tên</option><option value="0">một chiếc thuyền nhỏ</option><option value="4">tiếng chim hót</option><option value="2">đôi mái chèo</option><option value="1">hai hạt nhãn</option></select><em aria-live="polite"></em></label>
+<p class="tip">Em thử nghĩ thêm: cái trán tròn của cá heo giống vật gì ở quanh em?</p></section>
+<section id="p-tu-hay"><h2>📖 Từ Hay</h2><p class="intro">Bấm vào một từ để đưa vào “Giỏ từ của em” ở phần Luyện Tập.</p><h3 class="sub">Tả hình dáng</h3><div class="chips"><button type="button" class="chip">thon dài</button><button type="button" class="chip">mũm mĩm</button><button type="button" class="chip">chắc nịch</button><button type="button" class="chip">trơn láng</button><button type="button" class="chip">bóng loáng</button><button type="button" class="chip">xám bạc</button><button type="button" class="chip">đen láy</button><button type="button" class="chip">lanh lợi</button><button type="button" class="chip">cong cong</button><button type="button" class="chip">khỏe khoắn</button></div><h3 class="sub">Tả hoạt động</h3><div class="chips"><button type="button" class="chip">lao vút</button><button type="button" class="chip">tung mình</button><button type="button" class="chip">nhào lộn</button><button type="button" class="chip">quẫy đuôi</button><button type="button" class="chip">lượn vòng</button><button type="button" class="chip">ngoi lên</button><button type="button" class="chip">lặn xuống</button><button type="button" class="chip">vẫy chào</button></div><h3 class="sub">Từ láy</h3><div class="chips"><button type="button" class="chip">thoăn thoắt</button><button type="button" class="chip">nhịp nhàng</button><button type="button" class="chip">tung tăng</button><button type="button" class="chip">ríu rít</button><button type="button" class="chip">lấp lánh</button><button type="button" class="chip">tung tóe</button><button type="button" class="chip">ngộ nghĩnh</button><button type="button" class="chip">quấn quýt</button></div><h3 class="sub">Tả tình cảm</h3><div class="chips"><button type="button" class="chip">đáng yêu</button><button type="button" class="chip">thông minh</button><button type="button" class="chip">thân thiện</button><button type="button" class="chip">thích thú</button><button type="button" class="chip">trầm trồ</button><button type="button" class="chip">nhớ mãi</button><button type="button" class="chip">yêu mến</button></div><p id="note" aria-live="polite"></p></section>
+<section id="p-bai-mau"><h2>🌸 Bài Văn Mẫu</h2><p class="intro">Chú cá heo thông minh. Các câu được tô vàng có hình ảnh so sánh. Em đọc để học cách viết, rồi viết theo cảm nhận của riêng mình.</p><section class="part p0"><h3>Mở bài · Giới thiệu</h3><p>Hè vừa rồi, em được bố mẹ cho đi xem biểu diễn ở công viên hải dương. Trong các con vật, em thích nhất là chú cá heo.</p></section><section class="part p1"><h3>Thân bài · Tả hình dáng</h3><p>Chú to hơn cả người lớn. Thân hình chú <mark>thon dài như một chiếc thuyền nhỏ</mark>. Làn da xám bạc, trơn láng, lấp lánh dưới nắng. Cái đầu tròn nhô cao trông thật ngộ nghĩnh. Chiếc mõm dài lúc nào cũng <mark>như đang mỉm cười</mark>. Đôi mắt đen láy ánh lên vẻ lanh lợi. Trên lưng chú có chiếc vây cong cong, còn chiếc đuôi dẹt thì khỏe vô cùng.</p></section><section class="part p1"><h3>Thân bài · Tả hoạt động</h3><p>Chú bơi <mark>nhanh như một mũi tên</mark>. Nghe tiếng còi của cô huấn luyện viên, chú quẫy mạnh đuôi rồi tung mình lên không trung. Nước bắn tung tóe, khán giả vỗ tay rào rào. Chú còn khéo léo đội bóng và vẫy vây chào mọi người. Mỗi lần được thưởng cá, chú lại kêu lích rích như muốn cảm ơn.</p></section><section class="part p2"><h3>Kết bài · Tình cảm của em</h3><p>Em rất yêu chú cá heo đáng mến này. Em mong mọi người cùng giữ sạch biển để loài cá heo được sống vui vẻ.</p></section></section>
+<section id="p-luyen-tap"><h2>✍️ Luyện Tập</h2><p class="intro">Bài em viết được giữ lại trên máy này, nếu trình duyệt cho phép.</p>
+<p class="tip"><b>Giỏ từ của em:</b> <span id="basket">chưa có từ nào, hãy chọn ở phần Từ Hay.</span></p>
+<h3 class="step">Bước 1 · Đặt 2 câu có so sánh</h3><label for="s1">Câu 1</label><textarea id="s1" rows="2" placeholder="Đôi mắt chú …… như ……"></textarea><label for="s2">Câu 2</label><textarea id="s2" rows="2" placeholder="Chú bơi …… như ……"></textarea>
+<h3 class="step">Bước 2 · Viết cả bài</h3>
+<label for="mb">Mở bài</label><textarea id="mb" rows="3" placeholder="Em gặp chú cá heo ở đâu, khi nào?"></textarea><label for="tb1">Thân bài: hình dáng</label><textarea id="tb1" rows="5" placeholder="Thân, da, đầu, mắt, vây, đuôi của chú thế nào?"></textarea><label for="tb2">Thân bài: hoạt động</label><textarea id="tb2" rows="5" placeholder="Chú bơi, nhảy, kêu ra sao?"></textarea><label for="kb">Kết bài</label><textarea id="kb" rows="3" placeholder="Em có tình cảm, mong muốn gì?"></textarea>
+<p id="count" aria-live="polite"></p>
+<button type="button" class="go" id="copy">Chép cả bài văn</button> <span id="copied" aria-live="polite"></span>
+<h3 class="step">Bước 3 · Tự kiểm tra</h3><div class="check"><label><input type="checkbox" id="k0">Bài có đủ mở bài, thân bài, kết bài</label><label><input type="checkbox" id="k1">Em đã tả cả hình dáng và hoạt động</label><label><input type="checkbox" id="k2">Bài có ít nhất 2 hình ảnh so sánh</label><label><input type="checkbox" id="k3">Em đã nêu tình cảm với chú cá heo</label><label><input type="checkbox" id="k4">Em đã viết hoa đầu câu, đặt dấu chấm và soát chính tả</label></div><p id="praise" aria-live="polite"></p></section>
+</main></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let d={};try{d=JSON.parse(localStorage.getItem('sotay-caheo'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('sotay-caheo',JSON.stringify(d))}catch(e){}};
+const tabs=$$('nav a').map(a=>a.dataset.t);
+function show(){const h=location.hash.slice(1),t=tabs.includes(h)?h:tabs[0];tabs.forEach(k=>$('#p-'+k).hidden=k!==t);$$('nav a').forEach(a=>a.dataset.t===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+addEventListener('hashchange',show);show();
+$$('select').forEach(s=>s.onchange=()=>{s.parentNode.querySelector('em').textContent=!s.value?'':s.value===s.dataset.a?'⭐ Đúng rồi!':'Thử lại nhé'});
+d.w=d.w||[];
+function basket(){$$('.chip').forEach(c=>{const on=d.w.includes(c.textContent);c.classList.toggle('go',on);c.setAttribute('aria-pressed',on)});$('#basket').textContent=d.w.length?d.w.join(', '):'chưa có từ nào, hãy chọn ở phần Từ Hay.'}
+$$('.chip').forEach(c=>c.onclick=()=>{const w=c.textContent,i=d.w.indexOf(w);i<0?d.w.push(w):d.w.splice(i,1);$('#note').textContent=(i<0?'Đã thêm: ':'Đã bỏ: ')+w;basket();save()});basket();
+function count(){const n=['mb','tb1','tb2','kb'].map(i=>$('#'+i).value).join(' ').trim().split(/\s+/).filter(Boolean).length;$('#count').textContent='Bài của em có '+n+' chữ.'}
+$$('textarea').forEach(t=>{t.value=d[t.id]||'';t.oninput=()=>{d[t.id]=t.value;save();count()}});count();
+const boxes=$$('.check input');function praise(){$('#praise').textContent=boxes.every(b=>b.checked)?'🎉 Tuyệt vời! Em đã hoàn thành trang sổ tay cá heo.':''}
+boxes.forEach(b=>{b.checked=!!d[b.id];b.onchange=()=>{d[b.id]=b.checked;save();praise()}});praise();
+$('#copy').onclick=()=>{const parts=['mb','tb1','tb2','kb'].map(i=>$('#'+i).value.trim()).filter(Boolean),m=$('#copied');if(!parts.length){m.textContent='Em viết bài trước rồi mới chép nhé.';return}
+const fail=()=>m.textContent='Chưa chép được. Em hãy bôi đen từng đoạn để chép.';
+try{navigator.clipboard.writeText(parts.join('\n\n')).then(()=>m.textContent='Đã chép bài.',fail)}catch(e){fail()}};
+</script>
+</body>
+</html>
